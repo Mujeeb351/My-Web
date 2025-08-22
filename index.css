@@ -69,13 +69,14 @@ header{
     padding-top: 30px;
     padding-left: 30px;
     padding-right: 30px;
-    height: 92vh;
+    height: 100vh;
 }
 
 .row{
     flex: 50%;
     margin-right: 30px;
     padding: 50px 50px;
+    
     
 }
 
@@ -95,14 +96,27 @@ header{
     margin-bottom: 20px;
 }
 
-.row button{
-    padding: 10px;
-    margin-right: 100px;
+.emails{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.emails button{
+    padding: 10px;     
     background-color: aquamarine;
     border-style: none;
     border-radius: 10px;
     margin-top: 20px;
     margin-bottom: 20px;
+    
+}
+
+.emails button:hover{
+    transition: all 1s 1s ease-in;
+    width: 100px;
+    height: 50px;
+    background-color:rgb(21, 71, 73);
 }
 
 .row ul{
@@ -129,9 +143,10 @@ header{
     border-radius: 50px;
 }
 
+
 .profile2{
     background-color: blueviolet;
-    height: 92vh;
+    height: 100vh;
     width: 100%;
     display: flex;
     justify-content: space-between;
@@ -187,6 +202,7 @@ header{
 .projectimg{
     display: grid;
     grid-template-columns: repeat(4,1fr);
+    
 }
 
 .pimages img{
@@ -195,4 +211,16 @@ header{
     border: 1px solid #fff;
     margin-top: 30px;
     margin-left: 50px;
+    border-radius: 10px;
+       
 } 
+
+.pimages img:hover{
+    transition: all 1s ease-in-out;
+    width: 230px;
+    height: 230px;
+    overflow: hidden;
+    /* border-radius: 50%; */
+    background-color: chocolate;
+    
+}
