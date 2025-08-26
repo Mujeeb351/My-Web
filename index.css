@@ -25,8 +25,8 @@ header{
 }
 
 .logo h4:hover{
-    color: rgb(224, 18, 18);
     cursor: pointer;
+    text-shadow: 2px 2px 4px #fff;
 }
 
 .menus a{
@@ -66,7 +66,6 @@ header{
     justify-content: space-between;
     align-items: center;
     background-color: rgb(106, 207, 207);
-    padding-top: 30px;
     padding-left: 30px;
     padding-right: 30px;
     height: 100vh;
@@ -87,6 +86,7 @@ header{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-weight: bold;
     font-size: 50px;
+    text-shadow: 0 0 5px #FF0000, 0 0 10px #0000FF;
 }
 
 .row p{
@@ -113,34 +113,37 @@ header{
 }
 
 .emails button:hover{
-    transition: all 1s 1s ease-in;
-    width: 100px;
-    height: 50px;
     background-color:rgb(21, 71, 73);
+    box-shadow: 2px 2px 10px 5px yellowgreen;
+    color: #fff;
+    background-color: rgb(130, 196, 69);
 }
 
-.row ul{
-    list-style: none;
-    display: flex;
-    margin-right: 10px;
-}
-
-.row ul li{
+.social-icon{
     margin-top: 30px;
-    margin-right: 10px;
 }
 
-.row ul li a{    
-    text-decoration: none;
-    font-weight: bold;
-    color: chocolate;
+.social-icon a{
+    background-color: #74114e48;
+    padding: 10px;
+    margin-right: 20px;
+    border-radius: 20px;
 }
 
+.fa-brands{
+    color: rgba(7, 3, 24, 0.664);
+    font-size: 15px;
+}
+
+.social-icon a:hover{
+    box-shadow: 2px 2px 10px #fff;
+}
 
 .row img{
     height: 450px;
     margin-left: 100px;
     border-radius: 50px;
+    box-shadow: 0 4px 8px 0 rgba(197, 189, 189, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 }
 
 
@@ -186,7 +189,7 @@ header{
 .project{
     background-color: darkslategrey;
     width: 100%;
-    height: 100vh;
+    height: auto;
 }
 
 .phead h3{
@@ -201,26 +204,24 @@ header{
 
 .projectimg{
     display: grid;
-    grid-template-columns: repeat(4,1fr);
-    
+    grid-template-columns: repeat(4,1fr);  
+    grid-row-gap: 20px;  
 }
 
-.pimages img{
-    width: 250px;
-    height: 250px;
-    border: 1px solid #fff;
-    margin-top: 30px;
-    margin-left: 50px;
-    border-radius: 10px;
-       
-} 
-
-.pimages img:hover{
-    transition: all 1s ease-in-out;
-    width: 230px;
-    height: 230px;
-    overflow: hidden;
-    /* border-radius: 50%; */
-    background-color: chocolate;
-    
+.pimages{
+    background-image: url(./images/Profile\ Image.jpg);
+    height: 300px;
+    width: 300px;
+    background-size: cover;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    transition: height 4s width 4s ease-in;
 }
+
+.pimages:hover{
+    height: 310px;
+    width: 310px;
+    border-radius: 50%;
+}
+
