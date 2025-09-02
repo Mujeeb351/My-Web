@@ -219,10 +219,30 @@ header{
     transition: height 4s width 4s ease-in;
 }
 
+.img1, .img6{
+    background-image: url(./images/image.jpg);
+}
+
+.img2, .img7{
+    background-image: url(./images/img1.jpg);
+}
+
+.img3, .img8{
+    background-image: url(./images/img2.jpg);
+}
+
+.img4{
+    background-image: url(./images/img3.jpg);
+}
+
+.img5{
+    background-image: url(./images/img4.png);
+}
+
 .pimages:hover{
-    height: 310px;
-    width: 310px;
-    border-radius: 50%;
+    transform: scale(1.03);
+    transition: all 1s ease;
+    box-shadow: 2px 2px 5px rgb(255, 255, 255);
 }
 
 .service{
@@ -366,4 +386,24 @@ header{
     margin-top: 30px;
     display: block;
     border-radius: 20px;
+}
+
+footer{
+    height: 50px;
+    width: 100%;
+    bottom: 0;
+    background-color: rgb(85, 4, 20);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+footer .copyright{
+    margin-left: 100px;
+    color: #fff;
+}
+
+footer .date-time{
+    margin-right: 100px;
+    color: #fff;
 }
